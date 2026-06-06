@@ -13,7 +13,7 @@ body {
     justify-content: space-between;
     gap: 15px;
     background-color: #1F2937;
-    padding: 30px;
+    padding: 30px 100px;
 }
 
 ul {
@@ -26,16 +26,19 @@ ul {
 
 .first-content {
     display: flex;
-    gap: 15px;
+    gap: 100px;
     background-color: #1F2937;
     padding-top: 30px;
-    padding: 30px;
+    padding: 30px 100px;
+    align-items: center;
+    justify-content: center;
 }
 
 .first-content-text {
     display: flex;
     flex-direction: column;
     gap: 5px;
+    padding: 50px 0;
 }
 
 .header-logo {
@@ -57,13 +60,18 @@ li, .subtext, .image, .img-subtext {
 .image {
     background-color: gray;
     color: white;
-    padding: 50px 30px;
+    width: 700px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
 }
 
 button {
     background-color: #3882f6;
     color: white;
-    padding: 5px 15px;
+    padding: 5px 20px;
     border-radius: 5px;
 }
 
@@ -71,8 +79,9 @@ button {
     display: flex;
     align-items: center;
     flex-direction: column;
-    padding: 50px 20px;
+    padding: 30px 100px;
     gap: 15px;
+    justify-content: stretch;
 }
 
 .images {
@@ -88,7 +97,7 @@ button {
     border: 5px solid #3882f6;
     border-radius: 8px;
     align-self: center;
-    width: 150px;
+    width: 175px;
 }
 
 .info {
@@ -98,7 +107,7 @@ button {
 }
 
 .quote-section {
-    padding: 50px;
+    padding: 50px 100px;
     background-color: #e5e7eb;
     display: flex;
     flex-direction: column;
@@ -121,7 +130,10 @@ button {
     background-color: #3882f6;
     display: flex;
     justify-content: space-between;
-    padding: 30px 50px;
+    padding: 30px 100px;
+    margin-left: 75px;
+    margin-right: 75px;
+    border-radius: 10px;
 }
 
 .call-section button {
@@ -140,4 +152,8 @@ button {
     display: flex;
     justify-content: center;
     margin-top: 50px;
+}
+
+.title-subtext {
+    width: 450px;
 }
